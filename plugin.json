@@ -1,0 +1,18 @@
+{
+  "name": "Sliderz",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Sldz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/sliderz-arm32.so",
+  "file64": "VST/sliderz-arm64.so",
+  "description": "Two slider synths in one, in the spirit of the classic American semi-modular and duophonic keyboards of the early 1970s. BIG: three oscillators, ring modulator, four-pole filter, two envelopes, sample and hold, spring reverb and a patch bay whose cords override the built-in wiring. SMALL: a duophonic pair with hard sync, three filter versions and a high-pass. 64 programs.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

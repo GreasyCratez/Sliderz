@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "sliderz",
+  "kind": "instrument",
+  "style": "mono-bass",
+  "family": "Synth",
+  "tags": ["semi-modular", "analog-modeling", "duophonic", "ring-mod", "sync", "bass", "lead"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}
