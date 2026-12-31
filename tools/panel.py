@@ -6,7 +6,7 @@ sources and destinations, and the generated src/sz_params.h.
 import json
 import pathlib
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 UID = "Sldz"
 DESCRIPTION = ("Two slider synths in one, in the spirit of the classic American semi-modular and duophonic keyboards of the "
                "early 1970s. BIG: three oscillators, ring modulator, four-pole filter, two envelopes, sample and hold, spring "

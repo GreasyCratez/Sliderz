@@ -7,6 +7,7 @@
 // halfband -> DC block -> spring (BIG) -> echo -> chorus -> volume -> soft limit (sz_fx.h).
 // Files: sz_params.h (generated contract, tools/panel.py), sz_bank.h (programs, tools/bank.py). Numbers: docs/DESIGN.md.
 #include "sz_engine.h"
+#include "gc_levels.h"
 #include "sz_fx.h"
 #include "sz_bank.h"
 #include "mpc_cc_map.h"
@@ -60,7 +61,7 @@ public:
         info.vendor = "GreasyCratez";
         info.isInstrument = true;
         info.uniqueId = MPC_FOURCC('S', 'l', 'd', 'z');
-        info.version = 1000;
+        info.version = 1010;
         info.numInputs = 0;
         info.numOutputs = 2;
         info.tailSamples = 441000;
@@ -81,7 +82,7 @@ public:
         {
             std::vector<float> v = base;
             for (int j = 0; j < pr.count; ++j) v[(size_t)pr.set[j].id] = pr.set[j].v;
-            addProgram(pr.name, v);
+            addProgram(pr.name, gclev::level(pr.name, v));
         }
         fx_.init(192000.0f);
         for (int i = 0; i < kVoices; ++i) { v_[i].rnd = 0x1234567u + 7919u * (uint32_t)i; v_[i].clear(); }

@@ -51,6 +51,7 @@ Measured on a busy PC, best of five runs: one-voice programs at most 2.1 % of on
 
 ## Changes
 
+- 0.1.1: factory preset volumes evened out, so this plugin matches the other GreasyCratez instruments. Saved projects keep their volume. Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 - 0.1.0: first public release.
 
 ## Contact
